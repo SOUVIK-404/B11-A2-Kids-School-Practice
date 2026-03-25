@@ -157,6 +157,141 @@ nav {
 
 }
 
+/* Standard Curriculum section  */
+
+.curriculum-container {
+  background-image: url(../assets/bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+}
+
+.curriculum-container h1 {
+  text-align: center;
+  padding-top: 3.75rem;
+  padding-bottom: 4rem;
+  font-size: 2.85rem;
+  font-weight: bold;
+
+}
+
+
+.curriculum-card-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.75rem;
+}
+
+.curriculum-card {
+  text-align: center;
+  padding: 3rem 2.50rem;
+  border: 1px solid #DEF5FF;
+  box-shadow: 0 0 38.3px 0.94px rgba(0, 0, 0, 0.05);
+
+  border-radius: 1.25rem;
+
+
+}
+
+.curriculum-card h3 {
+
+  font-size: 1.5rem;
+  font-weight: bold;
+  padding-top: 2rem;
+  padding-bottom: 1.5rem;
+
+}
+
+.curriculum-card p {
+
+  font-size: 1rem;
+  font-weight: normal;
+  color: #808080;
+  line-height: 1.5;
+  padding-bottom: 2rem;
+
+}
+
+.curriculum-card button {
+
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  background-color: transparent;
+
+}
+
+
+
+
+
+
+/* Card-1 */
+.card-1 {
+  background-image: linear-gradient(to bottom, rgba(222, 245, 255, 1), rgba(255, 255, 255, 1));
+}
+
+.card-1 button {
+  color: #64C8FF;
+}
+
+/* Card-2 */
+
+.card-2 {
+  background-image: linear-gradient(to bottom, rgba(255, 244, 220, 1), rgba(255, 255, 255, 1));
+}
+
+.card-2 button {
+  color: #F0AA00;
+}
+
+/* Card-3 */
+
+.card-3 {
+  background-image: linear-gradient(to bottom, rgba(242, 232, 255, 1), rgba(255, 255, 255, 1));
+}
+
+.card-3 button {
+  color: #8700FF;
+}
+
+
+.curriculum-btn-container {
+
+  padding-top: 5rem;
+  padding-bottom: 3.50rem;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+
+  gap: .75rem;
+}
+
+.curriculum-btn-container button {
+  border: none;
+  height: 4rem;
+  width: 4rem;
+  border-radius: 50%;
+  background-color: orange;
+
+
+  padding: 1.25rem;
+}
+
+.curriculum-btn-container button i {
+  color: white;
+  font-size: 1.25rem;
+
+}
+
+
+
+
+
+
+
+
 
 
 
@@ -167,22 +302,17 @@ nav {
 
   .container {
     width: 100%;
-
     padding: 0 1rem;
-    border: 1px solid tomato;
-
   }
+
+  /* nav */
 
   nav {
     display: flex;
     flex-direction: column;
   }
 
-
-
-
-
-
+  /* banner */
   .banner-container {
 
     display: flex;
@@ -208,6 +338,30 @@ nav {
   }
 
 
+  /* Standard Curriculum section  */
+
+
+  .curriculum-container {
+    padding: 0 1rem;
+
+  }
+
+  .curriculum-container h1 {
+
+    font-size: 1.85rem;
+    padding-bottom: 2rem;
+
+  }
+
+  .curriculum-card-container {
+
+    flex-direction: column;
+    padding-bottom: 3rem;
+  }
+
+  .curriculum-btn-container {
+    display: none;
+  }
 
 
 
